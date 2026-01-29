@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><defs><filter id="blur"><feGaussianBlur in="SourceGraphic" stdDeviation="3"/></filter></defs><g filter="url(%23blur)"><rect fill="%23000" width="1920" height="1080"/><circle cx="960" cy="540" r="200" fill="%23111" opacity="0.3"/><circle cx="300" cy="200" r="150" fill="%23222" opacity="0.2"/><circle cx="1600" cy="800" r="180" fill="%23333" opacity="0.25"/></g></svg>') center/cover;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+#root {
+  width: 100%;
+  max-width: 500px;
+  z-index: 1;
+}
